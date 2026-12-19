@@ -4,17 +4,17 @@
     "url": "https://h2health.org",
     "icon": "https://icons.duckduckgo.com/ip3/h2health.org.ico",
     "slug": "h2-health",
-    "status": "down",
-    "uptime": "99.71%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "91.48%",
-    "uptimeMonth": "91.49%",
-    "uptimeYear": "98.24%",
-    "time": 1034,
-    "timeDay": 2800,
-    "timeWeek": 1442,
-    "timeMonth": 1034,
-    "timeYear": 1038,
+    "status": "up",
+    "uptime": "99.68%",
+    "uptimeDay": "52.39%",
+    "uptimeWeek": "87.70%",
+    "uptimeMonth": "90.76%",
+    "uptimeYear": "98.11%",
+    "time": 1035,
+    "timeDay": 1951,
+    "timeWeek": 1404,
+    "timeMonth": 1043,
+    "timeYear": 1039,
     "dailyMinutesDown": {
       "2026-01-21": 43,
       "2026-01-25": 34,
@@ -103,7 +103,8 @@
       "2026-11-24": 907,
       "2026-12-12": 636,
       "2026-12-11": 213,
-      "2026-12-18": 10
+      "2026-12-19": 82,
+      "2026-12-18": 604
     }
   },
   {
@@ -111,17 +112,17 @@
     "url": "https://www.pembroke-animal-hospital.com/",
     "icon": "https://icons.duckduckgo.com/ip3/www.pembroke-animal-hospital.com.ico",
     "slug": "pah",
-    "status": "down",
-    "uptime": "99.71%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "91.57%",
-    "uptimeMonth": "91.57%",
-    "uptimeYear": "98.28%",
-    "time": 1658,
-    "timeDay": 4068,
-    "timeWeek": 2141,
-    "timeMonth": 1983,
-    "timeYear": 1699,
+    "status": "up",
+    "uptime": "99.69%",
+    "uptimeDay": "52.73%",
+    "uptimeWeek": "87.75%",
+    "uptimeMonth": "90.84%",
+    "uptimeYear": "98.15%",
+    "time": 1661,
+    "timeDay": 3236,
+    "timeWeek": 2170,
+    "timeMonth": 2040,
+    "timeYear": 1696,
     "dailyMinutesDown": {
       "2026-01-03": 22,
       "2026-01-10": 17,
@@ -212,7 +213,8 @@
       "2026-11-24": 902,
       "2026-12-12": 636,
       "2026-12-11": 208,
-      "2026-12-18": 5
+      "2026-12-19": 82,
+      "2026-12-18": 599
     }
   },
   {
@@ -220,16 +222,16 @@
     "url": "https://dougdragon.com",
     "icon": "https://icons.duckduckgo.com/ip3/dougdragon.com.ico",
     "slug": "dd",
-    "status": "down",
-    "uptime": "99.72%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "91.67%",
-    "uptimeMonth": "91.66%",
-    "uptimeYear": "98.32%",
+    "status": "up",
+    "uptime": "99.70%",
+    "uptimeDay": "53.06%",
+    "uptimeWeek": "87.80%",
+    "uptimeMonth": "90.92%",
+    "uptimeYear": "98.19%",
     "time": 217,
-    "timeDay": 308,
-    "timeWeek": 142,
-    "timeMonth": 179,
+    "timeDay": 277,
+    "timeWeek": 153,
+    "timeMonth": 183,
     "timeYear": 214,
     "dailyMinutesDown": {
       "2026-01-03": 42,
@@ -318,7 +320,8 @@
       "2026-11-24": 897,
       "2026-12-12": 636,
       "2026-12-11": 203,
-      "2026-12-18": 0
+      "2026-12-19": 82,
+      "2026-12-18": 594
     }
   }
 ]
